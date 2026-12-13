@@ -1,0 +1,1 @@
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formout').textContent='Сообщение сформировано. Отправка и сохранение на сервере пока не подключены.';e.target.reset();});
